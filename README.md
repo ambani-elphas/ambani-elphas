@@ -1,3 +1,5 @@
+![Secure backends. Applied cryptography.](./banner.png)
+
 ## Hi, I'm Ambani Elphas👋
 
 **Software security engineer.** I build backend systems that are secure from the start: application security, applied cryptography and detection engineering.
