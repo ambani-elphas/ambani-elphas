@@ -1,8 +1,8 @@
 ## Hi, I'm Ambani Elphas👋
 
-Software engineer moving into **security engineering**. I spent six years building production software at Boudly Technologies in Nairobi, and I'm now a **Fulbright scholar** doing an **MS in Cybersecurity & Privacy at the University of Central Florida**.
+**Software security engineer.** I build backend systems that are secure from the start: application security, applied cryptography and detection engineering.
 
-I'm interested in building backend systems that are secure from the start: applied cryptography, application security and detection engineering.
+I spent six years building production software at Boudly Technologies in Nairobi, and I'm now a **Fulbright scholar** in the **MS Cybersecurity & Privacy program at the University of Central Florida**.
 
 ### 🛠️ Tech
 
