@@ -7,7 +7,9 @@ I'm interested in building backend systems that are secure from the start: appli
 ### 🛠️ Tech
 
 **Languages:** Java · Python · SQL · JavaScript
+
 **Backend:** Spring Boot · Spring Data JPA · FastAPI · SQLAlchemy · PostgreSQL · Docker
+
 **Security:** applied cryptography · threat modeling · secure API design
 
 ### 🎓 Education & certifications
