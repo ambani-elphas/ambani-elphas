@@ -1,4 +1,4 @@
-## Hi, I'm Ambani 👋
+## Hi, I'm Ambani Elphas👋
 
 Software engineer moving into **security engineering**. I spent six years building production software at Boudly Technologies in Nairobi, and I'm now a **Fulbright scholar** doing an **MS in Cybersecurity & Privacy at the University of Central Florida**.
 
